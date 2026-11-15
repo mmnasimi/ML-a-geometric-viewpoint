@@ -29,7 +29,7 @@ chapters:
       - file: session02/whiteboard
         title: "Whiteboard"
   - file: session03/index
-    title: "02 — The ML Landscape"
+    title: "03 — The ML Landscape"
     sections:
       - file: session03/notes
         title: "Lecture Notes"
@@ -45,4 +45,18 @@ chapters:
       - file: session04and05/jupyter05
         title: "Jupyter Notebook session 05"
       - file: session04and05/whiteboard
+        title: "Whiteboard"
+  - file: session06/index
+    title: "06 — The Shape of Decision"
+    sections:
+      - file: session06/notes
+        title: "Lecture Notes"
+      - file: session06/whiteboard
+        title: "Whiteboard"
+  - file: session07/index
+    title: "07 — What a Model Can See"
+    sections:
+      - file: session07/notes
+        title: "Lecture Notes"
+      - file: session07/whiteboard
         title: "Whiteboard"
