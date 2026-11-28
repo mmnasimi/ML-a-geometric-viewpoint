@@ -23,7 +23,8 @@ visible to a model.
 - **Session 05 — Gradient Descent and Normal Equation.**
 - **Session 06 — The Shape of Decision.** Logistic regression.
 - **Session 07 — What a Model Can See.** 
-- **Session 08 — coming ...**
+- **Session 08 — EDA & Appliances Energy Prediction Dataset.**
+- **Session 09 — Preprocessing, PCA, and Predictive Modeling.**
 
 ## License
 

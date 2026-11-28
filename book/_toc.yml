@@ -60,3 +60,15 @@ chapters:
         title: "Lecture Notes"
       - file: session07/whiteboard
         title: "Whiteboard"
+  - file: session08/index
+    title: "08 — EDA & Appliances Energy Prediction Dataset"
+    sections:
+      - file: session08/notes
+        title: "The Reference Paper"
+      - file: session08/jupyter
+        title: "Jupyter Notebook"
+  - file: session09/index
+    title: "09 — Preprocessing, PCA, and Predictive Modeling"
+    sections:
+      - file: session09/jupyter
+        title: "Jupyter Notebook"
