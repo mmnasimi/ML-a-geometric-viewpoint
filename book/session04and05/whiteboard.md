@@ -1,4 +1,4 @@
-# Session 02 — Whiteboard
+# Session 04&05 — Whiteboard
 
 :::{figure} whiteboard.jpg
 :alt: Whiteboard notes from Session 02

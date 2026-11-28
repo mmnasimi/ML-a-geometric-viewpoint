@@ -65,10 +65,12 @@ chapters:
     sections:
       - file: session08/notes
         title: "The Reference Paper"
-      - file: session08/jupyter
+      - file: session08/jupyter08
         title: "Jupyter Notebook"
   - file: session09/index
     title: "09 — Preprocessing, PCA, and Predictive Modeling"
     sections:
-      - file: session09/jupyter
+      - file: session09/notes
+        title: "The Reference Paper"
+      - file: session09/jupyter09
         title: "Jupyter Notebook"
